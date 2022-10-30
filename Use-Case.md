@@ -148,7 +148,7 @@
 # Макет пользовательского интерфейса
 ## Ссылка на фигму
 https://www.figma.com/file/xmcBCymtGpEbRmavSCRpX0/Untitled?node-id=71%3A105
-Превью:
-![Rectangle 3 (1)](https://user-images.githubusercontent.com/54900870/198886061-f3c3e306-cadb-43a9-afb6-ad06fa2d077b.svg)
+## Превью:
+![Rectangle 3](https://user-images.githubusercontent.com/54900870/198886131-7902001f-d9ce-466e-8f42-569763ff95cc.png)
 
 

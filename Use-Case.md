@@ -149,7 +149,6 @@
 ## Ссылка на фигму
 https://www.figma.com/file/xmcBCymtGpEbRmavSCRpX0/Untitled?node-id=71%3A105
 ## Превью:
-![Rectangle 3 (1)](https://user-images.githubusercontent.com/54900870/198886285-ae2d2504-6888-4ce3-8807-d9ae1c871959.svg)
-
+![Group 1](https://user-images.githubusercontent.com/54900870/198886350-0956b273-ab60-42a4-9010-db5a27fec69f.png)
 
 
